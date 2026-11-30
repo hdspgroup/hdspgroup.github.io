@@ -2,12 +2,12 @@
   "source": "DOI.org metadata with OpenAlex DOI discovery, plus Google Scholar profile sync",
   "authorId": "A5081714132",
   "scholarAuthorId": "R7gjbGIAAAAJ",
-  "fetchedAt": "2026-11-23T19:59:22.069Z",
+  "fetchedAt": "2026-11-30T21:00:15.137Z",
   "profile": {
     "id": "https://openalex.org/A5081714132",
     "name": "Henry Arguello",
-    "worksCount": 453,
-    "citedByCount": 5870,
+    "worksCount": 470,
+    "citedByCount": 5854,
     "openAlexUrl": "https://openalex.org/A5081714132",
     "orcid": "https://orcid.org/0000-0002-2202-253X",
     "institutions": [
@@ -15,12 +15,12 @@
     ]
   },
   "totals": {
-    "openAlexWorks": 452,
-    "worksWithDoi": 431,
-    "doiBackedWorks": 428,
-    "scholarWorks": 605,
+    "openAlexWorks": 462,
+    "worksWithDoi": 439,
+    "doiBackedWorks": 436,
+    "scholarWorks": 606,
     "mergedWorks": 598,
-    "omittedWithoutDoiCount": 21,
+    "omittedWithoutDoiCount": 23,
     "omittedUnavailableMetadataCount": 3
   },
   "publications": [
@@ -47,32 +47,6 @@
       "bestOaLocation": null,
       "venue": "Elsevier BV",
       "venueType": "posted-content",
-      "topics": []
-    },
-    {
-      "id": "https://openalex.org/W2737556149",
-      "title": "Analysis of the Potential for Wind Power Generation in the Cermin Beach Area as An Energy Reserve",
-      "publicationDate": "2025-01-17",
-      "publicationYear": 2025,
-      "doi": "10.22373/crc.v9i1.26773",
-      "doiUrl": "https://doi.org/10.22373/crc.v9i1.26773",
-      "type": "journal-article",
-      "typeCrossref": "journal-article",
-      "authors": [
-        "Purnama Helena T Hutabarat",
-        "Darma Yanti"
-      ],
-      "authorsCount": 2,
-      "primaryLocation": {
-        "landingPageUrl": "http://dx.doi.org/10.22373/crc.v9i1.26773",
-        "pdfUrl": "https://jurnal.ar-raniry.ac.id/index.php/circuit/article/download/26773/10355"
-      },
-      "bestOaLocation": {
-        "landingPageUrl": "http://dx.doi.org/10.22373/crc.v9i1.26773",
-        "pdfUrl": "https://jurnal.ar-raniry.ac.id/index.php/circuit/article/download/26773/10355"
-      },
-      "venue": "Circuit: Jurnal Ilmiah Pendidikan Teknik Elektro",
-      "venueType": "journal-article",
       "topics": []
     },
     {
@@ -1179,8 +1153,8 @@
       "title": "3D Unsupervised Sparse Gravimetry Imaging Guided by a Physics-Consistent Neural Field",
       "publicationDate": null,
       "publicationYear": 2026,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.1109/icip61757.2026.11630192",
+      "doiUrl": "https://doi.org/10.1109/icip61757.2026.11630192",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -1193,9 +1167,12 @@
       "authorsCount": 5,
       "primaryLocation": {
         "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:DIubQTN3OvUC",
-        "pdfUrl": null
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/11629556/11629860/11630192.pdf?arnumber=11630192"
       },
-      "bestOaLocation": null,
+      "bestOaLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.1109/icip61757.2026.11630192",
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/11629556/11629860/11630192.pdf?arnumber=11630192"
+      },
       "venue": "2026 IEEE International Conference on Image Processing (ICIP), 1-6",
       "venueType": null,
       "topics": [],
@@ -1851,8 +1828,8 @@
       "title": "Adjustable spatial resolution of compressive spectral images sensed by multispectral filter array-based sensors",
       "publicationDate": null,
       "publicationYear": 2016,
-      "doi": "10.17533/udea.redin.n78a12",
-      "doiUrl": "https://doi.org/10.17533/udea.redin.n78a12",
+      "doi": null,
+      "doiUrl": null,
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -2183,7 +2160,7 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "EAM Ortiz",
+        "EM Ortiz",
         "JS Mariño",
         "HA Fuentes"
       ],
@@ -2193,7 +2170,7 @@
         "pdfUrl": null
       },
       "bestOaLocation": null,
-      "venue": "Sistemas & Telemática 7 (13), 113-128",
+      "venue": "Sistemas y Telemática 7 (13), 113-128",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -2508,8 +2485,8 @@
       "title": "Anti-Forensic Diffusion Via Dnf-Guided Image Generation",
       "publicationDate": null,
       "publicationYear": 2025,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.1109/camsap66162.2025.11423948",
+      "doiUrl": "https://doi.org/10.1109/camsap66162.2025.11423948",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -2520,9 +2497,12 @@
       "authorsCount": 3,
       "primaryLocation": {
         "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:9LpHyFPp1DQC",
-        "pdfUrl": null
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/11423857/11423858/11423948.pdf?arnumber=11423948"
       },
-      "bestOaLocation": null,
+      "bestOaLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.1109/camsap66162.2025.11423948",
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/11423857/11423858/11423948.pdf?arnumber=11423948"
+      },
       "venue": "2025 IEEE 10th International Workshop on Computational Advances in Multi …",
       "venueType": null,
       "topics": [],
@@ -2582,8 +2562,8 @@
       "title": "Aprendizaje de clases de equivalencia de redes bayesianas basado en búsqueda competitiva de hormigas artificiales",
       "publicationDate": null,
       "publicationYear": 2014,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.15446/rev.colomb.biote.v16n2.47234",
+      "doiUrl": "https://doi.org/10.15446/rev.colomb.biote.v16n2.47234",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -4931,7 +4911,7 @@
       ],
       "authorsCount": 3,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:eMMeJKvmdy0C",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:eMMeJKvmdy0C",
         "pdfUrl": "https://www.osapublishing.org/viewmedia.cfm?URI=ao-55-33-9584&am=y"
       },
       "bestOaLocation": {
@@ -5074,7 +5054,7 @@
       ],
       "authorsCount": 4,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:KWzIFqRkAKkC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:KWzIFqRkAKkC",
         "pdfUrl": null
       },
       "bestOaLocation": null,
@@ -6290,8 +6270,8 @@
       "title": "DepthShield: Optical Depth Encoding for Image Tampering Detection",
       "publicationDate": null,
       "publicationYear": 2026,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.1109/tpami.2026.3750903",
+      "doiUrl": "https://doi.org/10.1109/tpami.2026.3750903",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -6305,9 +6285,12 @@
       "authorsCount": 6,
       "primaryLocation": {
         "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:1EqfMoDn7-AC",
-        "pdfUrl": null
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/34/4359286/11777669.pdf?arnumber=11777669"
       },
-      "bestOaLocation": null,
+      "bestOaLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.1109/tpami.2026.3750903",
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/34/4359286/11777669.pdf?arnumber=11777669"
+      },
       "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
       "venueType": null,
       "topics": [],
@@ -7554,12 +7537,39 @@
       "source": "google_scholar"
     },
     {
-      "id": "google-scholar:R7gjbGIAAAAJ:rFyVMFCKTwsC",
-      "title": "End-to-end optimization of sparse ultrasound linear probes",
+      "id": "google-scholar:R7gjbGIAAAAJ:NtGNdKbuCngC",
+      "title": "End-to-end diffractive optics with spectral separability regularization for spatial classification",
       "publicationDate": null,
       "publicationYear": 2026,
       "doi": null,
       "doiUrl": null,
+      "type": "scholar-article",
+      "typeCrossref": null,
+      "authors": [
+        "S Ardila",
+        "H Garcia",
+        "P Gómez",
+        "L Galvis",
+        "H Arguello"
+      ],
+      "authorsCount": 5,
+      "primaryLocation": {
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:NtGNdKbuCngC",
+        "pdfUrl": null
+      },
+      "bestOaLocation": null,
+      "venue": "Applied Optics 65 (34), 12039-12048",
+      "venueType": null,
+      "topics": [],
+      "source": "google_scholar"
+    },
+    {
+      "id": "google-scholar:R7gjbGIAAAAJ:rFyVMFCKTwsC",
+      "title": "End-to-end optimization of sparse ultrasound linear probes",
+      "publicationDate": null,
+      "publicationYear": 2026,
+      "doi": "10.1109/isbi61048.2026.11515335",
+      "doiUrl": "https://doi.org/10.1109/isbi61048.2026.11515335",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -7571,9 +7581,12 @@
       "authorsCount": 4,
       "primaryLocation": {
         "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:rFyVMFCKTwsC",
-        "pdfUrl": null
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/11515282/11515297/11515335.pdf?arnumber=11515335"
       },
-      "bestOaLocation": null,
+      "bestOaLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.1109/isbi61048.2026.11515335",
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/11515282/11515297/11515335.pdf?arnumber=11515335"
+      },
       "venue": "2026 IEEE 23rd International Symposium on Biomedical Imaging (ISBI), 1-5",
       "venueType": null,
       "topics": [],
@@ -8832,8 +8845,8 @@
       "title": "Hypercomplex Phase Retrieval",
       "publicationDate": null,
       "publicationYear": 2026,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.1016/bs.host.2026.03.001",
+      "doiUrl": "https://doi.org/10.1016/bs.host.2026.03.001",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -9149,8 +9162,8 @@
       "title": "Imaging guided pattern optimization for seismic acquisition geometries design with deep learning",
       "publicationDate": null,
       "publicationYear": 2026,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.1109/tgrs.2026.3698802",
+      "doiUrl": "https://doi.org/10.1109/tgrs.2026.3698802",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -9160,9 +9173,12 @@
       "authorsCount": 2,
       "primaryLocation": {
         "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:cSdaV2aYdYsC",
-        "pdfUrl": null
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/36/11333908/11547237.pdf?arnumber=11547237"
       },
-      "bestOaLocation": null,
+      "bestOaLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.1109/tgrs.2026.3698802",
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/36/11333908/11547237.pdf?arnumber=11547237"
+      },
       "venue": "IEEE Transactions on Geoscience and Remote Sensing",
       "venueType": null,
       "topics": [],
@@ -9210,7 +9226,7 @@
       ],
       "authorsCount": 1,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:Aul-kAQHnToC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=600&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:Aul-kAQHnToC",
         "pdfUrl": null
       },
       "bestOaLocation": null,
@@ -9337,7 +9353,7 @@
       ],
       "authorsCount": 1,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:bXQfdp6S9ecC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:bXQfdp6S9ecC",
         "pdfUrl": null
       },
       "bestOaLocation": null,
@@ -9787,8 +9803,8 @@
       "title": "Learning Geometry-Consistent Graphs for Multi-Modal Geophysical Data Interpolation",
       "publicationDate": null,
       "publicationYear": 2026,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.1109/icip61757.2026.11630104",
+      "doiUrl": "https://doi.org/10.1109/icip61757.2026.11630104",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -9800,9 +9816,12 @@
       "authorsCount": 4,
       "primaryLocation": {
         "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:Nufq_to8ts0C",
-        "pdfUrl": null
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/11629556/11629860/11630104.pdf?arnumber=11630104"
       },
-      "bestOaLocation": null,
+      "bestOaLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.1109/icip61757.2026.11630104",
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/11629556/11629860/11630104.pdf?arnumber=11630104"
+      },
       "venue": "2026 IEEE International Conference on Image Processing (ICIP), 1-6",
       "venueType": null,
       "topics": [],
@@ -10899,8 +10918,8 @@
       "title": "Multiresolution-based reconstruction for compressive spectral video sensing using a spectral multiplexing sensor",
       "publicationDate": null,
       "publicationYear": 2018,
-      "doi": "10.18273/revuin.v17n1-2018020",
-      "doiUrl": "https://doi.org/10.18273/revuin.v17n1-2018020",
+      "doi": null,
+      "doiUrl": null,
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -10935,7 +10954,7 @@
       ],
       "authorsCount": 3,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:-mN3Mh-tlDkC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:-mN3Mh-tlDkC",
         "pdfUrl": "http://xplorestaging.ieee.org/ielx7/8719845/8730213/08730257.pdf?arnumber=8730257"
       },
       "bestOaLocation": {
@@ -11028,8 +11047,8 @@
       "title": "NOWA: Null-space Optical Watermark for Invisible Capture Fingerprinting and Tamper Localization",
       "publicationDate": null,
       "publicationYear": 2026,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.48550/ARXIV.2512.22501",
+      "doiUrl": "https://doi.org/10.48550/ARXIV.2512.22501",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -11409,8 +11428,8 @@
       "title": "Optically Authenticated Hyperspectral Imaging: Detection and Restoration of Manipulated Data",
       "publicationDate": null,
       "publicationYear": 2026,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.1109/tgrs.2026.3697764",
+      "doiUrl": "https://doi.org/10.1109/tgrs.2026.3697764",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -11423,9 +11442,12 @@
       "authorsCount": 5,
       "primaryLocation": {
         "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:K4-iKlO5MD4C",
-        "pdfUrl": null
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/36/11333908/11538248.pdf?arnumber=11538248"
       },
-      "bestOaLocation": null,
+      "bestOaLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.1109/tgrs.2026.3697764",
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/36/11333908/11538248.pdf?arnumber=11538248"
+      },
       "venue": "IEEE Transactions on Geoscience and Remote Sensing",
       "venueType": null,
       "topics": [],
@@ -12578,8 +12600,8 @@
       "title": "Reconstruction of multispectral light field (5d plenoptic function) based on compressive sensing with colored coded apertures from 2D projections",
       "publicationDate": null,
       "publicationYear": 2016,
-      "doi": "10.17533/udea.redin.n80a14",
-      "doiUrl": "https://doi.org/10.17533/udea.redin.n80a14",
+      "doi": null,
+      "doiUrl": null,
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -13001,8 +13023,8 @@
       "title": "Seismic source recovery algorithm via internal learning in the cross-spread domain",
       "publicationDate": null,
       "publicationYear": 2022,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.3997/2214-4609.202282023",
+      "doiUrl": "https://doi.org/10.3997/2214-4609.202282023",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -13051,8 +13073,8 @@
       "title": "Semantic Index Encoder for Transformer-Based Hyperspectral Image Classification",
       "publicationDate": null,
       "publicationYear": 2025,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.1109/whispers69515.2025.11501567",
+      "doiUrl": "https://doi.org/10.1109/whispers69515.2025.11501567",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -13064,9 +13086,12 @@
       "authorsCount": 4,
       "primaryLocation": {
         "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:wGzT3bKASkAC",
-        "pdfUrl": null
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/11501308/11501557/11501567.pdf?arnumber=11501567"
       },
-      "bestOaLocation": null,
+      "bestOaLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.1109/whispers69515.2025.11501567",
+        "pdfUrl": "http://xplorestaging.ieee.org/ielx8/11501308/11501557/11501567.pdf?arnumber=11501567"
+      },
       "venue": "2025 15th Workshop on Hyperspectral Imaging and Signal Processing: Evolution …",
       "venueType": null,
       "topics": [],
@@ -13190,8 +13215,8 @@
       "title": "Shot-Gather Reconstruction on 3D Incomplete Surveys Using Deep Prior-Based Convolutional Neural Networks",
       "publicationDate": null,
       "publicationYear": 2022,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.3997/2214-4609.202282028",
+      "doiUrl": "https://doi.org/10.3997/2214-4609.202282028",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -13345,8 +13370,8 @@
       "title": "Single pixel compressive spectral polarization imaging using a movable micro-polarizer array",
       "publicationDate": null,
       "publicationYear": 2018,
-      "doi": "10.17533/udea.redin.n88a10",
-      "doiUrl": "https://doi.org/10.17533/udea.redin.n88a10",
+      "doi": null,
+      "doiUrl": null,
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -14747,7 +14772,7 @@
       ],
       "authorsCount": 3,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:HIFyuExEbWQC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:HIFyuExEbWQC",
         "pdfUrl": "http://xplorestaging.ieee.org/ielx7/6630487/6644900/06644929.pdf?arnumber=6644929"
       },
       "bestOaLocation": {
@@ -15335,9 +15360,9 @@
     },
     {
       "id": "google-scholar:R7gjbGIAAAAJ:g_UdREhPGEoC",
-      "title": "Systems and methods for privacy-preserving optics",
+      "title": "Systems and Methods for Privacy-Preserving Optics",
       "publicationDate": null,
-      "publicationYear": 2026,
+      "publicationYear": 2024,
       "doi": null,
       "doiUrl": null,
       "type": "scholar-article",
@@ -15353,7 +15378,7 @@
         "pdfUrl": null
       },
       "bestOaLocation": null,
-      "venue": "US Patent 12,651,379",
+      "venue": "US Patent App. 18/571,592",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
