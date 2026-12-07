@@ -2,12 +2,12 @@
   "source": "DOI.org metadata with OpenAlex DOI discovery, plus Google Scholar profile sync",
   "authorId": "A5081714132",
   "scholarAuthorId": "R7gjbGIAAAAJ",
-  "fetchedAt": "2026-11-30T21:00:15.137Z",
+  "fetchedAt": "2026-12-07T21:35:01.805Z",
   "profile": {
     "id": "https://openalex.org/A5081714132",
     "name": "Henry Arguello",
-    "worksCount": 470,
-    "citedByCount": 5854,
+    "worksCount": 472,
+    "citedByCount": 5919,
     "openAlexUrl": "https://openalex.org/A5081714132",
     "orcid": "https://orcid.org/0000-0002-2202-253X",
     "institutions": [
@@ -15,15 +15,40 @@
     ]
   },
   "totals": {
-    "openAlexWorks": 462,
+    "openAlexWorks": 465,
     "worksWithDoi": 439,
-    "doiBackedWorks": 436,
-    "scholarWorks": 606,
-    "mergedWorks": 598,
-    "omittedWithoutDoiCount": 23,
-    "omittedUnavailableMetadataCount": 3
+    "doiBackedWorks": 439,
+    "scholarWorks": 607,
+    "mergedWorks": 596,
+    "omittedWithoutDoiCount": 26,
+    "omittedUnavailableMetadataCount": 0
   },
   "publications": [
+    {
+      "id": "https://openalex.org/W7242023132",
+      "title": "Aprendizaje profundo guiado por la física para la inversión conjunta de datos de sondeo eléctrico vertical y magnetotelúricos",
+      "publicationDate": "2026-11-30",
+      "publicationYear": 2026,
+      "doi": "10.18273/revbol.v48n3-2026005",
+      "doiUrl": "https://doi.org/10.18273/revbol.v48n3-2026005",
+      "type": "journal-article",
+      "typeCrossref": "journal-article",
+      "authors": [
+        "Paul Goyes-Peñafiel",
+        "Adrián Pérez-Montejo",
+        "Umair bin Waheed",
+        "Henry Arguello"
+      ],
+      "authorsCount": 4,
+      "primaryLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.18273/revbol.v48n3-2026005",
+        "pdfUrl": null
+      },
+      "bestOaLocation": null,
+      "venue": "Boletín de Geología",
+      "venueType": "journal-article",
+      "topics": []
+    },
     {
       "id": "https://openalex.org/W7171406422",
       "title": "MambaStyle: Efficient StyleGAN Inversion for Real Image Editing with State-Space Models",
@@ -316,34 +341,6 @@
       "topics": []
     },
     {
-      "id": "https://openalex.org/W3112842430",
-      "title": "Fusion of Hyperspectral and Multispectral Images Based on a Centralized Non-local Sparsity Model of Abundance Maps",
-      "publicationDate": "2020-10-01",
-      "publicationYear": 2020,
-      "doi": "10.14483/22487638.16904",
-      "doiUrl": "https://doi.org/10.14483/22487638.16904",
-      "type": "journal-article",
-      "typeCrossref": "journal-article",
-      "authors": [
-        "Edwin Vargas",
-        "Kevin Arias",
-        "Fernando Rojas",
-        "Henry Arguello"
-      ],
-      "authorsCount": 4,
-      "primaryLocation": {
-        "landingPageUrl": "http://dx.doi.org/10.14483/22487638.16904",
-        "pdfUrl": "https://revistas.udistrital.edu.co/index.php/Tecnura/article/download/16904/16374"
-      },
-      "bestOaLocation": {
-        "landingPageUrl": "http://dx.doi.org/10.14483/22487638.16904",
-        "pdfUrl": "https://revistas.udistrital.edu.co/index.php/Tecnura/article/download/16904/16374"
-      },
-      "venue": "Tecnura",
-      "venueType": "journal-article",
-      "topics": []
-    },
-    {
       "id": "https://openalex.org/W2974202205",
       "title": "ADMM-based\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" altimg=\"si9.svg\">\n                      <mml:mrow>\n                        <mml:msub>\n                          <mml:mi>ℓ</mml:mi>\n                          <mml:mn>1</mml:mn>\n                        </mml:msub>\n                        <mml:mspace width=\"0.16em\"/>\n                        <mml:mo linebreak=\"goodbreak\">−</mml:mo>\n                        <mml:mspace width=\"0.16em\"/>\n                        <mml:msub>\n                          <mml:mi>ℓ</mml:mi>\n                          <mml:mn>1</mml:mn>\n                        </mml:msub>\n                      </mml:mrow>\n                    </mml:math>\n                    optimization algorithm for robust sparse channel estimation in OFDM systems",
       "publicationDate": "2020-02-01",
@@ -474,32 +471,6 @@
         "pdfUrl": "http://xplorestaging.ieee.org/ielx7/83/8835130/08887542.pdf?arnumber=8887542"
       },
       "venue": "IEEE Transactions on Image Processing",
-      "venueType": "journal-article",
-      "topics": []
-    },
-    {
-      "id": "https://openalex.org/W2978817688",
-      "title": "Sparse Subspace Clustering in Hyperspectral Images using Incomplete Pixels",
-      "publicationDate": "2019-09-20",
-      "publicationYear": 2019,
-      "doi": "10.22430/22565337.1205",
-      "doiUrl": "https://doi.org/10.22430/22565337.1205",
-      "type": "journal-article",
-      "typeCrossref": "journal-article",
-      "authors": [
-        "Jorge Luis Bacca",
-        "Henry Arguello"
-      ],
-      "authorsCount": 2,
-      "primaryLocation": {
-        "landingPageUrl": "http://dx.doi.org/10.22430/22565337.1205",
-        "pdfUrl": "https://revistas.itm.edu.co/index.php/tecnologicas/article/download/1205/1293"
-      },
-      "bestOaLocation": {
-        "landingPageUrl": "http://dx.doi.org/10.22430/22565337.1205",
-        "pdfUrl": "https://revistas.itm.edu.co/index.php/tecnologicas/article/download/1205/1293"
-      },
-      "venue": "TecnoLógicas",
       "venueType": "journal-article",
       "topics": []
     },
@@ -696,6 +667,35 @@
       "topics": []
     },
     {
+      "id": "https://openalex.org/W2786200951",
+      "title": "Snapshot Compressive Multispectral Cameras",
+      "publicationDate": "2017-02-15",
+      "publicationYear": 2017,
+      "doi": "10.1002/047134608x.w8345",
+      "doiUrl": "https://doi.org/10.1002/047134608x.w8345",
+      "type": "other",
+      "typeCrossref": "other",
+      "authors": [
+        "Gonzalo R. Arce",
+        "Hoover Rueda",
+        "Claudia V. Correa",
+        "Ana Ramirez",
+        "Henry Arguello"
+      ],
+      "authorsCount": 5,
+      "primaryLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.1002/047134608x.w8345",
+        "pdfUrl": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2F047134608X.W8345"
+      },
+      "bestOaLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.1002/047134608x.w8345",
+        "pdfUrl": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2F047134608X.W8345"
+      },
+      "venue": "Wiley Encyclopedia of Electrical and Electronics Engineering",
+      "venueType": "other",
+      "topics": []
+    },
+    {
       "id": "https://openalex.org/W2513743118",
       "title": "Diseño de Patrones de Estratificación de Cultivos en el Departamento del Huila Colombia, Minería de Datos para una Agricultura de Precisión",
       "publicationDate": "2016-01-01",
@@ -717,35 +717,6 @@
       "bestOaLocation": null,
       "venue": "Proceedings of the 14th LACCEI International Multi-Conference for Engineering, Education, and Technology: “Engineering Innovations for Global Sustainability”",
       "venueType": "proceedings-article",
-      "topics": []
-    },
-    {
-      "id": "https://openalex.org/W2500494004",
-      "title": "Aplicaciones y retos del sensado remoto hiperespectral en la geología colombiana",
-      "publicationDate": "2015-09-10",
-      "publicationYear": 2015,
-      "doi": "10.19053/01211129.3845",
-      "doiUrl": "https://doi.org/10.19053/01211129.3845",
-      "type": "journal-article",
-      "typeCrossref": "journal-article",
-      "authors": [
-        "Ariolfo Camacho-Velasco",
-        "Cesar Augusto Vargas-García",
-        "Fernando Antonio Rojas-Morales",
-        "Sergio Fernando Castillo-Castelblanco",
-        "Henry Arguello-Fuentes"
-      ],
-      "authorsCount": 5,
-      "primaryLocation": {
-        "landingPageUrl": "http://dx.doi.org/10.19053/01211129.3845",
-        "pdfUrl": "http://revistas.uptc.edu.co/revistas/index.php/ingenieria/article/viewFile/3845/3450"
-      },
-      "bestOaLocation": {
-        "landingPageUrl": "http://dx.doi.org/10.19053/01211129.3845",
-        "pdfUrl": "http://revistas.uptc.edu.co/revistas/index.php/ingenieria/article/viewFile/3845/3450"
-      },
-      "venue": "REVISTA FACULTAD DE INGENIERÍA",
-      "venueType": "journal-article",
       "topics": []
     },
     {
@@ -1264,9 +1235,9 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "A Camacho Velasco",
-        "CA Vargas García",
-        "H Arguello Fuentes"
+        "AC Velasco",
+        "CAV García",
+        "HA Fuentes"
       ],
       "authorsCount": 3,
       "primaryLocation": {
@@ -1533,9 +1504,9 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "F Medina Rojas",
-        "H Arguello Fuentes",
-        "C Gómez Santamaría"
+        "FM Rojas",
+        "HA Fuentes",
+        "CG Santamaía"
       ],
       "authorsCount": 3,
       "primaryLocation": {
@@ -2510,11 +2481,11 @@
     },
     {
       "id": "google-scholar:R7gjbGIAAAAJ:bKqednn6t2AC",
-      "title": "Aplicações e desafios do sensoriamento remoto hiperespectral na geologia colombiana",
+      "title": "Aplicaciones y retos del sensado remoto hiperespectral en la geología colombiana",
       "publicationDate": null,
       "publicationYear": 2015,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.19053/01211129.3845",
+      "doiUrl": "https://doi.org/10.19053/01211129.3845",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -2526,10 +2497,13 @@
       "authorsCount": 4,
       "primaryLocation": {
         "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:bKqednn6t2AC",
-        "pdfUrl": null
+        "pdfUrl": "http://revistas.uptc.edu.co/revistas/index.php/ingenieria/article/viewFile/3845/3450"
       },
-      "bestOaLocation": null,
-      "venue": "Revista Facultad de Ingeniería 24 (40), 17-29",
+      "bestOaLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.19053/01211129.3845",
+        "pdfUrl": "http://revistas.uptc.edu.co/revistas/index.php/ingenieria/article/viewFile/3845/3450"
+      },
+      "venue": "Facultad de Ingeniería 24 (40), 17-29",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -2567,8 +2541,8 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "EF Cardozo",
-        "H Arguello Fuentes"
+        "EFC Ojeda",
+        "HA Fuentes"
       ],
       "authorsCount": 2,
       "primaryLocation": {
@@ -2614,8 +2588,8 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "EF Cardozo Ojeda",
-        "H Arguello Fuentes"
+        "EFC Ojeda",
+        "HA Fuentes"
       ],
       "authorsCount": 2,
       "primaryLocation": {
@@ -2658,8 +2632,8 @@
       "source": "google_scholar"
     },
     {
-      "id": "google-scholar:R7gjbGIAAAAJ:F1b5ZUV5XREC",
-      "title": "Arquitectura de almacenamiento masivo de datos en la infraestructura grid usando el middleware glite",
+      "id": "google-scholar:R7gjbGIAAAAJ:isC4tDSrTZIC",
+      "title": "Arquitectura de almacenamiento masivo de datos en la infraestructura Grid usando el middlewareglite",
       "publicationDate": null,
       "publicationYear": 2012,
       "doi": "10.14483/udistrital.jour.tecnura.2012.4.a02",
@@ -2667,21 +2641,21 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "IF Gómez",
-        "CA Varela",
+        "IFG Pedraza",
+        "CAV Garzón",
         "HA Fuentes",
         "JCE Ramírez"
       ],
       "authorsCount": 4,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:F1b5ZUV5XREC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:isC4tDSrTZIC",
         "pdfUrl": "http://revistas.udistrital.edu.co/ojs/index.php/Tecnura/article/viewFile/6850/8434"
       },
       "bestOaLocation": {
         "landingPageUrl": "http://dx.doi.org/10.14483/udistrital.jour.tecnura.2012.4.a02",
         "pdfUrl": "http://revistas.udistrital.edu.co/ojs/index.php/Tecnura/article/viewFile/6850/8434"
       },
-      "venue": "Ingenium 13 (25), 84-94",
+      "venue": "Tecnura 16 (34), 28-42",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -2707,31 +2681,6 @@
       },
       "bestOaLocation": null,
       "venue": "Gerencia Tecnológica Informática 7 (19), 59-68",
-      "venueType": null,
-      "topics": [],
-      "source": "google_scholar"
-    },
-    {
-      "id": "google-scholar:R7gjbGIAAAAJ:nqdriD65xNoC",
-      "title": "Arquitectura óptica de único pixel para el sensado compresivo de imágenes hiperespectrales",
-      "publicationDate": null,
-      "publicationYear": 2014,
-      "doi": null,
-      "doiUrl": null,
-      "type": "scholar-article",
-      "typeCrossref": null,
-      "authors": [
-        "HF Rueda-Chacón",
-        "CA Vargas-García",
-        "H Arguello-Fuentes"
-      ],
-      "authorsCount": 3,
-      "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:nqdriD65xNoC",
-        "pdfUrl": null
-      },
-      "bestOaLocation": null,
-      "venue": "Revista Facultad de Ingeniería Universidad de Antioquia, 124-133",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -2828,14 +2777,14 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "CA Vargas García",
-        "CE García Sánchez",
-        "H Arguello Fuentes",
-        "..."
+        "CAV García",
+        "CEG Sánchez",
+        "HA Fuentes",
+        "RGT Sáez"
       ],
       "authorsCount": 4,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:OR75R8vi5nAC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:OR75R8vi5nAC",
         "pdfUrl": null
       },
       "bestOaLocation": null,
@@ -2921,7 +2870,7 @@
       ],
       "authorsCount": 5,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:WwIwg2wKZ0QC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:WwIwg2wKZ0QC",
         "pdfUrl": "http://xplorestaging.ieee.org/ielx7/10402605/10403414/10403507.pdf?arnumber=10403507"
       },
       "bestOaLocation": {
@@ -3318,13 +3267,12 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "K Sánchez",
-        "J Bacca",
-        "L Arévalo-Sánchez",
         "H Arguello",
-        "S Castillo"
+        "J Bacca",
+        "S Castillo",
+        "L Arévalo-Sánchez"
       ],
-      "authorsCount": 5,
+      "authorsCount": 4,
       "primaryLocation": {
         "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:27LrP4qxOz0C",
         "pdfUrl": "https://revistas.itm.edu.co/index.php/tecnologicas/article/download/1654/1844"
@@ -3333,7 +3281,7 @@
         "landingPageUrl": "http://dx.doi.org/10.22430/22565337.1654",
         "pdfUrl": "https://revistas.itm.edu.co/index.php/tecnologicas/article/download/1654/1844"
       },
-      "venue": "TecnoLógicas 24 (50), 172-188",
+      "venue": "TecnoLógicas 24 (50), e1654",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -3348,20 +3296,20 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "J Pinto",
         "H Rueda-Chacón",
+        "JE Pinto",
         "H Arguello"
       ],
       "authorsCount": 3,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:7H_MAutzIkAC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:7H_MAutzIkAC",
         "pdfUrl": "https://revistas.itm.edu.co/index.php/tecnologicas/article/download/1232/1191"
       },
       "bestOaLocation": {
         "landingPageUrl": "http://dx.doi.org/10.22430/22565337.1232",
         "pdfUrl": "https://revistas.itm.edu.co/index.php/tecnologicas/article/download/1232/1191"
       },
-      "venue": "TecnoLógicas 22 (45), 111-130",
+      "venue": "TecnoLógicas 22 (45), 109-128",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -4030,7 +3978,7 @@
       "source": "google_scholar"
     },
     {
-      "id": "google-scholar:R7gjbGIAAAAJ:Nw_I7GeUguwC",
+      "id": "google-scholar:R7gjbGIAAAAJ:dTyEYWd-f8wC",
       "title": "Compact spatio-spectral algorithm for single image super-resolution in hyperspectral imaging",
       "publicationDate": null,
       "publicationYear": 2016,
@@ -4039,20 +3987,20 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "MA Marquez Castellanos",
+        "MA Marquez",
         "CA Vargas",
         "H Arguello"
       ],
       "authorsCount": 3,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:Nw_I7GeUguwC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:dTyEYWd-f8wC",
         "pdfUrl": "http://www.revistas.unal.edu.co/index.php/ingeinv/article/viewFile/54267/58067"
       },
       "bestOaLocation": {
         "landingPageUrl": "http://dx.doi.org/10.15446/ing.investig.v36n3.54267",
         "pdfUrl": "http://www.revistas.unal.edu.co/index.php/ingeinv/article/viewFile/54267/58067"
       },
-      "venue": null,
+      "venue": "Ingeniería e Investigación 36 (3), 117-124",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -4123,7 +4071,7 @@
       ],
       "authorsCount": 5,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:4aZ_i-5WJEQC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:4aZ_i-5WJEQC",
         "pdfUrl": null
       },
       "bestOaLocation": null,
@@ -4552,8 +4500,8 @@
       "title": "Compressive spectral image reconstruction using deep prior and low-rank tensor representation",
       "publicationDate": null,
       "publicationYear": 2021,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.1364/ao.420305",
+      "doiUrl": "https://doi.org/10.1364/ao.420305",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -4911,7 +4859,7 @@
       ],
       "authorsCount": 3,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:eMMeJKvmdy0C",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:eMMeJKvmdy0C",
         "pdfUrl": "https://www.osapublishing.org/viewmedia.cfm?URI=ao-55-33-9584&am=y"
       },
       "bestOaLocation": {
@@ -6345,7 +6293,7 @@
       "source": "google_scholar"
     },
     {
-      "id": "google-scholar:R7gjbGIAAAAJ:2ywjKiB__4kC",
+      "id": "google-scholar:R7gjbGIAAAAJ:ufrVoPGSRksC",
       "title": "Design and development of a speech synthesis software for colombian spanish applied to communication through mobile devices",
       "publicationDate": null,
       "publicationYear": 2012,
@@ -6354,17 +6302,17 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "HFR Chacon",
-        "CVC Pugliese",
+        "HFR Ch",
+        "CV Correa",
         "HA Fuentes"
       ],
       "authorsCount": 3,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:2ywjKiB__4kC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:ufrVoPGSRksC",
         "pdfUrl": null
       },
       "bestOaLocation": null,
-      "venue": "DYNA: revista de la Facultad de Minas. Universidad Nacional de Colombia …",
+      "venue": "Dyna 79 (173), 71-80",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -6394,7 +6342,7 @@
     },
     {
       "id": "google-scholar:R7gjbGIAAAAJ:FsLZdJ3BAzkC",
-      "title": "DESIGN AND IMPLEMENTATION OF A WIRELESS SOFTWARE-DEFINED RADIO TESTBED",
+      "title": "Design and implementation of a wireless software-defined radio testbed radio testbed",
       "publicationDate": null,
       "publicationYear": 2013,
       "doi": null,
@@ -6402,8 +6350,8 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "S Pino Gallardo",
-        "H Arguello Fuentes"
+        "SAP Gallardo",
+        "HA Fuentes"
       ],
       "authorsCount": 2,
       "primaryLocation": {
@@ -6411,7 +6359,7 @@
         "pdfUrl": null
       },
       "bestOaLocation": null,
-      "venue": "Dyna 80 (180), 67-76",
+      "venue": "DYNA: revista de la Facultad de Minas. Universidad Nacional de Colombia …",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -7189,7 +7137,7 @@
       ],
       "authorsCount": 2,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:5awf1xo2G04C",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:5awf1xo2G04C",
         "pdfUrl": "http://www.revistas.unal.edu.co/index.php/dyna/article/viewFile/51422/57890"
       },
       "bestOaLocation": {
@@ -7412,9 +7360,9 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "DF Galvis-Carreño",
-        "YH Mejía-Melgarejo",
-        "H Arguello-Fuentes"
+        "DFG Carreño",
+        "YHM Melgarejo",
+        "HA Fuentes"
       ],
       "authorsCount": 3,
       "primaryLocation": {
@@ -7422,7 +7370,7 @@
         "pdfUrl": null
       },
       "bestOaLocation": null,
-      "venue": "Dyna 81 (188), 116-124",
+      "venue": "DYNA: revista de la Facultad de Minas. Universidad Nacional de Colombia …",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -8213,9 +8161,9 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "J Marín Alfonso",
-        "L Betancur Agudelo",
-        "H Arguello Fuentes"
+        "JM Alfonso",
+        "LB Agudelo",
+        "HA Fuentes"
       ],
       "authorsCount": 3,
       "primaryLocation": {
@@ -8259,25 +8207,28 @@
     },
     {
       "id": "google-scholar:R7gjbGIAAAAJ:v6i8RKmR8ToC",
-      "title": "Fusion of Hyperspectral and Multispectral Images Based on a Non-locally Centralized Sparse Model of Abundance Maps",
+      "title": "Fusion of Hyperspectral and Multispectral Images Based on a Centralized Non-local Sparsity Model of Abundance Maps",
       "publicationDate": null,
       "publicationYear": 2020,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.14483/22487638.16904",
+      "doiUrl": "https://doi.org/10.14483/22487638.16904",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "K Arias",
         "E Vargas",
+        "K Arias",
         "F Rojas",
         "H Arguello"
       ],
       "authorsCount": 4,
       "primaryLocation": {
         "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:v6i8RKmR8ToC",
-        "pdfUrl": null
+        "pdfUrl": "https://revistas.udistrital.edu.co/index.php/Tecnura/article/download/16904/16374"
       },
-      "bestOaLocation": null,
+      "bestOaLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.14483/22487638.16904",
+        "pdfUrl": "https://revistas.udistrital.edu.co/index.php/Tecnura/article/download/16904/16374"
+      },
       "venue": "Tecnura 24 (66), 62-75",
       "venueType": null,
       "topics": [],
@@ -8663,9 +8614,9 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "N Diaz",
-        "H Rueda",
-        "H Arguello"
+        "NE Diaz",
+        "HFR Chacon",
+        "HA Fuentes"
       ],
       "authorsCount": 3,
       "primaryLocation": {
@@ -10146,7 +10097,7 @@
       ],
       "authorsCount": 1,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:tH6gc1N1XXoC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=600&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:tH6gc1N1XXoC",
         "pdfUrl": null
       },
       "bestOaLocation": null,
@@ -10235,7 +10186,7 @@
     },
     {
       "id": "google-scholar:R7gjbGIAAAAJ:uDGL6kOW6j0C",
-      "title": "Metabolic Flows Balance in Saccharomyces cerevisiae based on Intracellular Compartmentalization",
+      "title": "Metabolic flows balance in Saccharomyces cerevisiae based on intracellular compartmentalization.",
       "publicationDate": null,
       "publicationYear": 2013,
       "doi": null,
@@ -10250,11 +10201,11 @@
       ],
       "authorsCount": 4,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:uDGL6kOW6j0C",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:uDGL6kOW6j0C",
         "pdfUrl": null
       },
       "bestOaLocation": null,
-      "venue": "Revista Colombiana de Biotecnología 15 (2), 18-28",
+      "venue": null,
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -10846,7 +10797,7 @@
       ],
       "authorsCount": 6,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:prdVHNxh-e8C",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:prdVHNxh-e8C",
         "pdfUrl": "http://xplorestaging.ieee.org/ielx7/8719845/8730213/08730233.pdf?arnumber=8730233"
       },
       "bestOaLocation": {
@@ -10954,7 +10905,7 @@
       ],
       "authorsCount": 3,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:-mN3Mh-tlDkC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:-mN3Mh-tlDkC",
         "pdfUrl": "http://xplorestaging.ieee.org/ielx7/8719845/8730213/08730257.pdf?arnumber=8730257"
       },
       "bestOaLocation": {
@@ -11622,8 +11573,8 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "I Manotas Gutiérrez",
-        "H Arguello Fuentes"
+        "IM Gutiérrez",
+        "HA Fuentes"
       ],
       "authorsCount": 2,
       "primaryLocation": {
@@ -11858,6 +11809,32 @@
       "source": "google_scholar"
     },
     {
+      "id": "google-scholar:R7gjbGIAAAAJ:pUxgyZctzPYC",
+      "title": "Physics-guided deep learning for joint inversion of vertical electrical sounding and magnetotelluric data",
+      "publicationDate": null,
+      "publicationYear": 2026,
+      "doi": null,
+      "doiUrl": null,
+      "type": "scholar-article",
+      "typeCrossref": null,
+      "authors": [
+        "P Goyes-Peñafiel",
+        "A Pérez-Montejo",
+        "U bin Waheed",
+        "H Arguello"
+      ],
+      "authorsCount": 4,
+      "primaryLocation": {
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:pUxgyZctzPYC",
+        "pdfUrl": null
+      },
+      "bestOaLocation": null,
+      "venue": "Boletín de Geología 48 (3), 91-108",
+      "venueType": null,
+      "topics": [],
+      "source": "google_scholar"
+    },
+    {
       "id": "google-scholar:R7gjbGIAAAAJ:J3LtWjKFLicC",
       "title": "Plug-and-play algorithm coupled with low-rank quadratic envelope regularization for compressive spectral imaging",
       "publicationDate": null,
@@ -11980,9 +11957,9 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "CA Vargas García",
-        "H Arguello Fuentes",
-        "RG Torres Sáez"
+        "CAV García",
+        "HA Fuentes",
+        "RGT Sáez"
       ],
       "authorsCount": 3,
       "primaryLocation": {
@@ -12019,8 +11996,8 @@
       "source": "google_scholar"
     },
     {
-      "id": "google-scholar:R7gjbGIAAAAJ:L_l9e5I586QC",
-      "title": "Prediccion de la estructura secundaria de proteinas usando Maquinas de soporte Vectorial",
+      "id": "google-scholar:R7gjbGIAAAAJ:YsMSGLbcyi4C",
+      "title": "Predicción de la estructura secundaria de proteínas usando máquinas de soporte vectorial.",
       "publicationDate": null,
       "publicationYear": 2012,
       "doi": null,
@@ -12028,17 +12005,17 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "RGT Sáez",
-        "HA Fuentes",
-        "DJD Quintero"
+        "DJ Delgado",
+        "H Arguello",
+        "R Torres"
       ],
       "authorsCount": 3,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:L_l9e5I586QC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:YsMSGLbcyi4C",
         "pdfUrl": null
       },
       "bestOaLocation": null,
-      "venue": null,
+      "venue": "Revista Colombiana de Biotecnología 14 (1), 233-244",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -12597,7 +12574,7 @@
     },
     {
       "id": "google-scholar:R7gjbGIAAAAJ:5ugPr518TE4C",
-      "title": "Reconstruction of multispectral light field (5d plenoptic function) based on compressive sensing with colored coded apertures from 2D projections",
+      "title": "Reconstruction of multispectral light field (5d plenoptic function) based on compressive sensing with colored coded apertures from 2d projections",
       "publicationDate": null,
       "publicationYear": 2016,
       "doi": null,
@@ -12630,9 +12607,9 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "T Gelvez",
-        "H Rueda",
-        "H Arguello"
+        "TG Rubio",
+        "HFR Chacon",
+        "HA Fuentes"
       ],
       "authorsCount": 3,
       "primaryLocation": {
@@ -12643,7 +12620,7 @@
         "landingPageUrl": "http://dx.doi.org/10.11144/javeriana.iyu21-2.rsic",
         "pdfUrl": "http://revistas.javeriana.edu.co/index.php/iyu/article/viewFile/16843/15174"
       },
-      "venue": "Ingeniería y Universidad 21 (2), 213-229",
+      "venue": "Ingeniería y universidad 21 (2), 213-229",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -13828,33 +13805,6 @@
       "source": "google_scholar"
     },
     {
-      "id": "google-scholar:R7gjbGIAAAAJ:hkOj_22Ku90C",
-      "title": "Snapshot compressive multispectral cameras",
-      "publicationDate": null,
-      "publicationYear": 1999,
-      "doi": null,
-      "doiUrl": null,
-      "type": "scholar-article",
-      "typeCrossref": null,
-      "authors": [
-        "GR Arce",
-        "H Rueda",
-        "CV Correa",
-        "A Ramirez",
-        "H Arguello"
-      ],
-      "authorsCount": 5,
-      "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=600&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:hkOj_22Ku90C",
-        "pdfUrl": null
-      },
-      "bestOaLocation": null,
-      "venue": "Wiley Encyclopedia of Electrical and Electronics Engineering, 1-22",
-      "venueType": null,
-      "topics": [],
-      "source": "google_scholar"
-    },
-    {
       "id": "google-scholar:R7gjbGIAAAAJ:Wq2b2clWBLsC",
       "title": "Snapshot compressive spectral depth imaging from coded aberrations",
       "publicationDate": null,
@@ -13994,20 +13944,20 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "Ó Espitia Mendoza",
-        "Y Mejía Melgarejo",
-        "H Arguello Fuentes"
+        "ÓE Mendoza",
+        "YHM Melgarejo",
+        "HA Fuentes"
       ],
       "authorsCount": 3,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:XiVPGOgt02cC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:XiVPGOgt02cC",
         "pdfUrl": "http://revistas.javeriana.edu.co/index.php/iyu/article/viewFile/12222/13773"
       },
       "bestOaLocation": {
         "landingPageUrl": "http://dx.doi.org/10.11144/javeriana.iyu20-2.scaa",
         "pdfUrl": "http://revistas.javeriana.edu.co/index.php/iyu/article/viewFile/12222/13773"
       },
-      "venue": "Ingeniería y Universidad 20 (2), 411-431",
+      "venue": "Ingeniería y universidad 20 (2), 411-431",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -14091,30 +14041,6 @@
       "source": "google_scholar"
     },
     {
-      "id": "google-scholar:R7gjbGIAAAAJ:1Ye0OR6EYb4C",
-      "title": "Sparse subspace clustering for hyperspectral images using incomplete pixels",
-      "publicationDate": null,
-      "publicationYear": 2019,
-      "doi": null,
-      "doiUrl": null,
-      "type": "scholar-article",
-      "typeCrossref": null,
-      "authors": [
-        "J Bacca",
-        "H Arguello"
-      ],
-      "authorsCount": 2,
-      "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:1Ye0OR6EYb4C",
-        "pdfUrl": null
-      },
-      "bestOaLocation": null,
-      "venue": "TecnoLógicas 22 (46), 6-19",
-      "venueType": null,
-      "topics": [],
-      "source": "google_scholar"
-    },
-    {
       "id": "google-scholar:R7gjbGIAAAAJ:XUvXOeBm_78C",
       "title": "Sparse subspace clustering for hyperspectral images with missing pixels",
       "publicationDate": null,
@@ -14138,6 +14064,33 @@
         "pdfUrl": "http://xplorestaging.ieee.org/ielx7/8719845/8730213/08730242.pdf?arnumber=8730242"
       },
       "venue": "2019 XXII Symposium on Image, Signal Processing and Artificial Vision …",
+      "venueType": null,
+      "topics": [],
+      "source": "google_scholar"
+    },
+    {
+      "id": "google-scholar:R7gjbGIAAAAJ:1Ye0OR6EYb4C",
+      "title": "Sparse subspace clustering in hyperspectral images using incomplete pixels",
+      "publicationDate": null,
+      "publicationYear": 2019,
+      "doi": "10.22430/22565337.1205",
+      "doiUrl": "https://doi.org/10.22430/22565337.1205",
+      "type": "scholar-article",
+      "typeCrossref": null,
+      "authors": [
+        "J Bacca",
+        "H Arguello"
+      ],
+      "authorsCount": 2,
+      "primaryLocation": {
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:1Ye0OR6EYb4C",
+        "pdfUrl": "https://revistas.itm.edu.co/index.php/tecnologicas/article/download/1205/1293"
+      },
+      "bestOaLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.22430/22565337.1205",
+        "pdfUrl": "https://revistas.itm.edu.co/index.php/tecnologicas/article/download/1205/1293"
+      },
+      "venue": "TecnoLógicas 22 (46), 7-20",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -14230,8 +14183,8 @@
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
-        "HF Rueda Chacón",
-        "H Arguello Fuentes"
+        "HFR Chacon",
+        "HA Fuentes"
       ],
       "authorsCount": 2,
       "primaryLocation": {
@@ -14347,7 +14300,7 @@
       ],
       "authorsCount": 3,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:HE397vMXCloC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:HE397vMXCloC",
         "pdfUrl": "https://www.osapublishing.org/viewmedia.cfm?URI=josaa-33-12-2312&am=y"
       },
       "bestOaLocation": {
@@ -14772,7 +14725,7 @@
       ],
       "authorsCount": 3,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=500&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:HIFyuExEbWQC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:HIFyuExEbWQC",
         "pdfUrl": "http://xplorestaging.ieee.org/ielx7/6630487/6644900/06644929.pdf?arnumber=6644929"
       },
       "bestOaLocation": {
@@ -14795,19 +14748,19 @@
       "typeCrossref": null,
       "authors": [
         "H Vargas",
-        "A Camacho",
-        "H Arguello"
+        "AC Velasco",
+        "HA Fuentes"
       ],
       "authorsCount": 3,
       "primaryLocation": {
-        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:wKETBy42zhYC",
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=300&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:wKETBy42zhYC",
         "pdfUrl": "https://revistas.itm.edu.co/index.php/tecnologicas/article/download/1228/1192"
       },
       "bestOaLocation": {
         "landingPageUrl": "http://dx.doi.org/10.22430/22565337.1228",
         "pdfUrl": "https://revistas.itm.edu.co/index.php/tecnologicas/article/download/1228/1192"
       },
-      "venue": "TecnoLógicas 22 (45), 131-145",
+      "venue": "TecnoLógicas 22 (45), 129-143",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -15360,9 +15313,9 @@
     },
     {
       "id": "google-scholar:R7gjbGIAAAAJ:g_UdREhPGEoC",
-      "title": "Systems and Methods for Privacy-Preserving Optics",
+      "title": "Systems and methods for privacy-preserving optics",
       "publicationDate": null,
-      "publicationYear": 2024,
+      "publicationYear": 2026,
       "doi": null,
       "doiUrl": null,
       "type": "scholar-article",
@@ -15378,16 +15331,16 @@
         "pdfUrl": null
       },
       "bestOaLocation": null,
-      "venue": "US Patent App. 18/571,592",
+      "venue": "US Patent 12,651,379",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
     },
     {
       "id": "google-scholar:R7gjbGIAAAAJ:U0iAMwwPxtsC",
-      "title": "Systems and Methods for Recognizing Human Actions from Privacy-Preserving Optics",
+      "title": "Systems and methods for recognizing human actions from privacy-preserving optics",
       "publicationDate": null,
-      "publicationYear": 2024,
+      "publicationYear": 2026,
       "doi": null,
       "doiUrl": null,
       "type": "scholar-article",
@@ -15406,7 +15359,7 @@
         "pdfUrl": null
       },
       "bestOaLocation": null,
-      "venue": "US Patent App. 18/351,806",
+      "venue": "US Patent 12,738,096",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
