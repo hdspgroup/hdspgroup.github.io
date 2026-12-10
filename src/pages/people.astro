@@ -13,18 +13,20 @@ const metadata = {
   title: 'People',
 };
 
-const totalMembers =
-  1 +
-  peopleCategories.reduce((count, category) => {
-    return count + category.members.length;
-  }, 0);
+// Throws at build time if a category in src/data/people.ts is renamed.
+const countOf = (title: string) => peopleCategories.find((category) => category.title === title)!.members.length;
+
+const alumniCount = countOf('Alumni');
+// Current members: everyone except alumni, plus the principal investigator.
+const totalMembers = 1 + peopleCategories.reduce((count, category) => count + category.members.length, 0) - alumniCount;
 
 const studentResearchers =
-  peopleCategories.find((category) => category.title === 'Doctoral Students')!.members.length +
-  peopleCategories.find((category) => category.title === 'Master Students')!.members.length +
-  peopleCategories.find((category) => category.title === 'Undergraduate Students')!.members.length;
+  countOf('Doctoral Students') +
+  countOf('Master Students') +
+  countOf('Undergraduate Thesis Students') +
+  countOf('Research Seedbed');
 
-const collaboratorsCount = peopleCategories.find((category) => category.title === 'Collaborators')!.members.length;
+const collaboratorsCount = countOf('Collaborators');
 
 const getInitials = (name: string) =>
   name
@@ -56,7 +58,11 @@ const getInitials = (name: string) =>
   <Stats
     title="Team overview"
     stats={[
-      { title: 'People listed', amount: String(totalMembers), classes: { amount: 'text-hdsp-logo-stat text-primary' } },
+      {
+        title: 'Current members',
+        amount: String(totalMembers),
+        classes: { amount: 'text-hdsp-logo-stat text-primary' },
+      },
       {
         title: 'Student researchers',
         amount: String(studentResearchers),
@@ -68,8 +74,8 @@ const getInitials = (name: string) =>
         classes: { amount: 'text-hdsp-logo-stat text-primary' },
       },
       {
-        title: 'Categories',
-        amount: String(peopleCategories.length + 1),
+        title: 'Alumni',
+        amount: String(alumniCount),
         classes: { amount: 'text-hdsp-logo-stat text-primary' },
       },
     ]}
@@ -177,13 +183,13 @@ const getInitials = (name: string) =>
                       <Image
                         src={member.image}
                         alt={member.name}
-                        width={80}
-                        height={80}
-                        class="h-10 w-10 shrink-0 rounded-lg object-cover shadow-md"
+                        width={160}
+                        height={160}
+                        class="h-20 !w-20 shrink-0 rounded-full border border-primary/20 bg-white object-cover shadow-md"
                       />
                     ) : (
                       <div
-                        class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-xs font-bold text-white shadow-md"
+                        class="flex h-20 w-20 shrink-0 items-center justify-center rounded-full text-lg font-bold text-white shadow-md"
                         style="background: linear-gradient(90deg, #ff2600 0 10%, transparent 10% 15%, #fffb00 15% 25%, transparent 25% 30%, #2dae36 30% 40%, transparent 40% 45%, #0433ff 45% 58%, transparent 58%) top / 100% 3px no-repeat, #0433ff;"
                       >
                         {getInitials(member.name)}
