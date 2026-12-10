@@ -29,11 +29,11 @@ const link = APP_BLOG?.post?.isEnabled ? getPermalink(post.permalink, 'post') : 
   {
     image &&
       (link ? (
-        <a class="group relative block h-full bg-white/80 p-2 dark:bg-[#030b18]" href={link ?? 'javascript:void(0)'}>
-          <div class="relative h-64 overflow-hidden rounded-md bg-white/80 dark:bg-[#030b18] sm:h-80 lg:h-full lg:min-h-[320px]">
+        <a class="group relative block h-full bg-white/80 p-2 dark:bg-[#181b21]" href={link ?? 'javascript:void(0)'}>
+          <div class="relative h-64 overflow-hidden rounded-md bg-white/80 dark:bg-[#181b21] sm:h-80 lg:h-full lg:min-h-[320px]">
             <Image
               src={image}
-              class="h-full w-full rounded-md bg-white/80 object-cover transition duration-300 group-hover:scale-[1.03] dark:bg-[#030b18]"
+              class="h-full w-full rounded-md bg-white/80 object-cover transition duration-300 group-hover:scale-[1.03] dark:bg-[#181b21]"
               widths={[400, 900]}
               width={900}
               sizes="(max-width: 900px) 400px, 900px"
@@ -45,10 +45,10 @@ const link = APP_BLOG?.post?.isEnabled ? getPermalink(post.permalink, 'post') : 
           </div>
         </a>
       ) : (
-        <div class="relative h-64 overflow-hidden bg-white/80 p-2 dark:bg-[#030b18] sm:h-80 lg:h-full lg:min-h-[320px]">
+        <div class="relative h-64 overflow-hidden bg-white/80 p-2 dark:bg-[#181b21] sm:h-80 lg:h-full lg:min-h-[320px]">
           <Image
             src={image}
-            class="h-full w-full rounded-md bg-white/80 object-cover dark:bg-[#030b18]"
+            class="h-full w-full rounded-md bg-white/80 object-cover dark:bg-[#181b21]"
             widths={[400, 900]}
             width={900}
             sizes="(max-width: 900px) 400px, 900px"
