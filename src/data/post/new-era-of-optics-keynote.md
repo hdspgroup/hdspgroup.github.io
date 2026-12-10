@@ -15,7 +15,7 @@ tags:
   - UIS
 ---
 
-The combination of optics and artificial intelligence is changing how images are captured and interpreted across science and industry. In this context, the HDSP research seedbed held the keynote talk **The New Era of Optics, When Light Meets AI**, the fourth session of the **Forum on Computational Optics and Deep Learning: Applications and Challenges**, a free cycle of four activities held during the 2026-2 academic semester and open to the whole UIS community.
+The combination of optics and artificial intelligence is changing how images are captured and interpreted across science and industry. In this context, the HDSP research seedbed held the keynote talk **The New Era of Optics, When Light Meets AI** on Friday, October 30, 2026, a **four (4) hour** session and the fourth of the **Forum on Computational Optics and Deep Learning: Applications and Challenges**, a free cycle of four activities held during the 2026-2 academic semester and open to the whole UIS community.
 
 The talk was given by **Prof. Hans Garcia** ([Google Scholar](https://scholar.google.com/citations?user=Y_hfNeIAAAAJ&hl=es&oi=ao)). It started from the **theoretical foundations of light** and its role in today's science and technology, and then explored the relationship between **optics, image processing, and artificial intelligence**.
 

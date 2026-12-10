@@ -14,7 +14,7 @@ tags:
   - UIS
 ---
 
-Experimental work is where theoretical concepts are tested against real measurements. With this in mind, the HDSP research seedbed held the **Practical Workshop on Optical Systems and Data Acquisition**, the third session of the **Forum on Computational Optics and Deep Learning: Applications and Challenges**, a free cycle of four activities held during the 2026-2 academic semester and open to the whole UIS community.
+Experimental work is where theoretical concepts are tested against real measurements. With this in mind, the HDSP research seedbed held the **Practical Workshop on Optical Systems and Data Acquisition** on Friday, October 23, 2026, a **four (4) hour** session and the third of the **Forum on Computational Optics and Deep Learning: Applications and Challenges**, a free cycle of four activities held during the 2026-2 academic semester and open to the whole UIS community.
 
 The workshop was led by the Ph.D. student **Pablo Gomez** ([Google Scholar](https://scholar.google.com/citations?hl=es&user=t7WlM0QAAAAJ)). It opened with an introduction to the **optical devices** available in the laboratory, explaining how each experimental component works and what it is used for.
 
