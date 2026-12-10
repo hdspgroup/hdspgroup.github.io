@@ -107,9 +107,10 @@ function normalizeText(value) {
     .trim();
 }
 
+// Crossref titles can carry inline markup (e.g. MathML), which would render as raw tags.
 function normalizeTitle(value) {
-  if (Array.isArray(value)) return value.find(Boolean) ?? null;
-  return value ?? null;
+  const title = Array.isArray(value) ? value.find(Boolean) : value;
+  return title ? htmlToText(title) : null;
 }
 
 function normalizeVenue(value) {

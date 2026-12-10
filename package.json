@@ -1,7 +1,7 @@
 {
-  "name": "@onwidget/astrowind",
-  "version": "1.0.0-beta.52",
-  "description": "AstroWind: A free template using Astro 5.0 and Tailwind CSS. Astro starter theme.",
+  "name": "hdspgroup-website",
+  "version": "1.0.0",
+  "description": "Website of the HDSP Research Group (UIS).",
   "type": "module",
   "private": true,
   "engines": {
@@ -41,7 +41,6 @@
     "@astrojs/partytown": "^2.1.4",
     "@astrojs/tailwind": "^5.1.5",
     "@eslint/js": "^9.33.0",
-    "@iconify-json/flat-color-icons": "^1.2.1",
     "@iconify-json/tabler": "^1.2.20",
     "@tailwindcss/typography": "^0.5.16",
     "@types/js-yaml": "^4.0.9",

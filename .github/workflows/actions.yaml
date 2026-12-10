@@ -7,6 +7,14 @@ on:
   push:
     branches:
       - main
+  # Bot pushes made with GITHUB_TOKEN don't trigger `push`, so redeploy after the publications refresh.
+  workflow_run:
+    workflows:
+      - Update Publications
+    types:
+      - completed
+    branches:
+      - main
 
 permissions:
   contents: read
@@ -17,6 +25,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     strategy:
       matrix:
@@ -35,7 +44,7 @@ jobs:
       # - run: npm test
 
   deploy:
-    if: github.event_name == 'push'
+    if: github.event_name != 'pull_request'
     needs:
       - build
     runs-on: ubuntu-latest

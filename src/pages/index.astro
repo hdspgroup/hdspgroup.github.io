@@ -4,6 +4,13 @@ import Features2 from '~/components/widgets/Features2.astro';
 import Hero from '~/components/widgets/Hero.astro';
 import Stats from '~/components/widgets/Stats.astro';
 import Layout from '~/layouts/PageLayout.astro';
+import publicationsData from '~/data/openalex-publications.json';
+
+// Refreshed weekly by .github/workflows/update-publications.yml. Same >= 2010 filter as src/pages/publications.astro.
+const publicationsCount = publicationsData.publications
+  .filter((publication) => (publication.publicationYear ?? 0) >= 2010)
+  .length.toLocaleString('en-US');
+const citationsCount = publicationsData.profile.citedByCount.toLocaleString('en-US');
 
 const metadata = {
   title: 'High Dimensional Signal Processing Research Group',
@@ -37,8 +44,8 @@ const metadata = {
     title="HDSP at a glance"
     stats={[
       { title: 'MinCiencias classification', amount: 'A1', classes: { amount: 'text-hdsp-logo-stat text-primary' } },
-      { title: 'Research laboratories', amount: '2', classes: { amount: 'text-hdsp-logo-stat text-primary' } },
-      { title: 'Core research areas', amount: '6', classes: { amount: 'text-hdsp-logo-stat text-primary' } },
+      { title: 'Publications', amount: publicationsCount, classes: { amount: 'text-hdsp-logo-stat text-primary' } },
+      { title: 'Citations', amount: citationsCount, classes: { amount: 'text-hdsp-logo-stat text-primary' } },
       { title: 'Home institution', amount: 'UIS', classes: { amount: 'text-hdsp-logo-stat text-primary' } },
     ]}
   />

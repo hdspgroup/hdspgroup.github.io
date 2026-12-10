@@ -8,6 +8,8 @@ export type Person = {
   name: string;
   title: string;
   description?: string;
+  /** Optional photo, e.g. '~/assets/images/people/jane-doe.jpg'. Without it the card shows initials. */
+  image?: string;
   links?: PersonLink[];
 };
 

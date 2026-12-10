@@ -61,7 +61,7 @@ const profileDisplayName = `Professor ${profileName}`;
 
 const metadata = {
   title: 'Publications',
-  description: `Publications for ${profileDisplayName}.`,
+  description: `Publications by ${profileDisplayName} and the HDSP Research Group.`,
 };
 
 const formatDate = (value: string | null) =>
@@ -109,8 +109,8 @@ const latestUpdate = new Date(dataset.fetchedAt).toLocaleDateString('en-US', {
 <Layout metadata={metadata}>
   <HeroText
     tagline="Publications"
-    title={`Research output by ${profileDisplayName}`}
-    subtitle={`Weekly updated.`}
+    title="HDSP publications"
+    subtitle={`Publications by ${profileDisplayName} and the HDSP Research Group. Updated weekly.`}
     callToAction={{
       text: 'Google Scholar profile',
       href: scholarProfileUrl,
@@ -176,7 +176,7 @@ const latestUpdate = new Date(dataset.fetchedAt).toLocaleDateString('en-US', {
                 <article class="tech-panel p-4">
                   <div class="flex flex-wrap items-start justify-between gap-4">
                     <div class="max-w-4xl">
-                      <h3 class="text-lg font-semibold font-heading dark:text-white">
+                      <h3 class="text-lg font-semibold font-heading break-words dark:text-white">
                         {linkForPublication(publication) ? (
                           <a
                             href={linkForPublication(publication)}

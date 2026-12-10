@@ -29,23 +29,13 @@ export default defineConfig({
       applyBaseStyles: false,
     }),
     sitemap({
-      filter: (page) => !page.includes('/homes/mobile-app'),
+      // Tag pages are noindex (src/config.yaml); the app pages are placeholders/redirects.
+      filter: (page) => !/\/(tag|homes)\//.test(page),
     }),
     mdx(),
     icon({
       include: {
         tabler: ['*'],
-        'flat-color-icons': [
-          'template',
-          'gallery',
-          'approval',
-          'document',
-          'advertising',
-          'currency-exchange',
-          'voice-presentation',
-          'business-contact',
-          'database',
-        ],
       },
     }),
 
@@ -72,10 +62,6 @@ export default defineConfig({
       config: './src/config.yaml',
     }),
   ],
-
-  image: {
-    domains: ['cdn.pixabay.com'],
-  },
 
   markdown: {
     remarkPlugins: [readingTimeRemarkPlugin],

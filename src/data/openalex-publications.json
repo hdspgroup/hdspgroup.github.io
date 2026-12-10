@@ -342,7 +342,7 @@
     },
     {
       "id": "https://openalex.org/W2974202205",
-      "title": "ADMM-based\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" altimg=\"si9.svg\">\n                      <mml:mrow>\n                        <mml:msub>\n                          <mml:mi>ℓ</mml:mi>\n                          <mml:mn>1</mml:mn>\n                        </mml:msub>\n                        <mml:mspace width=\"0.16em\"/>\n                        <mml:mo linebreak=\"goodbreak\">−</mml:mo>\n                        <mml:mspace width=\"0.16em\"/>\n                        <mml:msub>\n                          <mml:mi>ℓ</mml:mi>\n                          <mml:mn>1</mml:mn>\n                        </mml:msub>\n                      </mml:mrow>\n                    </mml:math>\n                    optimization algorithm for robust sparse channel estimation in OFDM systems",
+      "title": "ADMM-based ℓ 1 − ℓ 1 optimization algorithm for robust sparse channel estimation in OFDM systems",
       "publicationDate": "2020-02-01",
       "publicationYear": 2020,
       "doi": "10.1016/j.sigpro.2019.107296",

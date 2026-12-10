@@ -1297,6 +1297,13 @@
   margin-bottom: 0.5rem;
   box-shadow: none;
 }
+
+/* Frost the side pills like the nav rail so page text doesn't show through them. */
+#header .hdsp-nav-brand a > span,
+#header .hdsp-nav-tools,
+#header .hdsp-nav-cta .btn {
+  backdrop-filter: blur(20px) saturate(1.35);
+}
 .dark #header.scroll > div:first-child,
 #header.scroll.dark > div:first-child {
   background: transparent;
