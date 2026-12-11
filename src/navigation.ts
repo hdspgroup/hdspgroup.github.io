@@ -33,6 +33,13 @@ export const headerData = {
       icon: 'tabler:flask',
     },
     {
+      text: 'Llavero 2026',
+      href: '/llavero-2026',
+      icon: 'tabler:gift',
+      // Only shown on this day (Colombia time); the page itself stays online for the NFC keychains.
+      onlyOn: '2026-12-15',
+    },
+    {
       text: 'DIRECTOR App',
       href: getPermalink('/homes/director-app'),
       disabled: true,

@@ -15,6 +15,7 @@ interface Link {
   ariaLabel?: string;
   icon?: string;
   disabled?: boolean;
+  onlyOn?: string;
 }
 
 interface MenuLink extends Link {
@@ -94,8 +95,8 @@ const visibleLinks = links.filter(isEnabledLink);
         class="flex flex-col md:flex-row md:self-center w-full md:w-auto text-lg md:text-[0.8125rem] font-semibold md:justify-center"
       >
         {
-          visibleLinks.map(({ text, href, links, icon }) => (
-            <li class={links?.length ? 'dropdown' : ''}>
+          visibleLinks.map(({ text, href, links, icon, onlyOn }) => (
+            <li class={links?.length ? 'dropdown' : ''} hidden={!!onlyOn} data-only-on={onlyOn}>
               {links?.length ? (
                 <>
                   <button
@@ -129,6 +130,7 @@ const visibleLinks = links.filter(isEnabledLink);
                     { 'aw-link-active': href === currentPath },
                   ]}
                   href={href}
+                  data-astro-reload={onlyOn ? true : undefined}
                 >
                   {icon && <Icon name={icon} class="hdsp-nav-link-icon h-3.5 w-3.5" />}
                   {text}
@@ -138,6 +140,12 @@ const visibleLinks = links.filter(isEnabledLink);
           ))
         }
       </ul>
+      <script is:inline data-astro-rerun>
+        (() => {
+          const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Bogota' }).format(new Date());
+          document.querySelectorAll('[data-only-on]').forEach((li) => (li.hidden = li.dataset.onlyOn !== today));
+        })();
+      </script>
     </nav>
     <div
       class:list={[
