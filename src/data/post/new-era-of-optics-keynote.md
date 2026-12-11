@@ -37,3 +37,9 @@ Overall, the talk showed how light and AI together open new ways to address comp
 
 **Organized by:** semillero HDSP  
 **Funded by:** 2026 Strengthening Plan, VIE - UIS
+
+## Watch the Recording
+
+<div class="not-prose my-8">
+  <iframe src="https://www.youtube.com/embed/jtIhXaYrxvY" title="Keynote Talk: The New Era of Optics, When Light Meets AI" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="w-full aspect-video rounded-lg shadow-lg"></iframe>
+</div>
