@@ -2,12 +2,12 @@
   "source": "DOI.org metadata with OpenAlex DOI discovery, plus Google Scholar profile sync",
   "authorId": "A5081714132",
   "scholarAuthorId": "R7gjbGIAAAAJ",
-  "fetchedAt": "2026-12-07T21:35:01.805Z",
+  "fetchedAt": "2026-12-15T04:44:28.454Z",
   "profile": {
     "id": "https://openalex.org/A5081714132",
     "name": "Henry Arguello",
-    "worksCount": 472,
-    "citedByCount": 5919,
+    "worksCount": 468,
+    "citedByCount": 5942,
     "openAlexUrl": "https://openalex.org/A5081714132",
     "orcid": "https://orcid.org/0000-0002-2202-253X",
     "institutions": [
@@ -15,12 +15,12 @@
     ]
   },
   "totals": {
-    "openAlexWorks": 465,
-    "worksWithDoi": 439,
-    "doiBackedWorks": 439,
+    "openAlexWorks": 461,
+    "worksWithDoi": 437,
+    "doiBackedWorks": 437,
     "scholarWorks": 607,
     "mergedWorks": 596,
-    "omittedWithoutDoiCount": 26,
+    "omittedWithoutDoiCount": 24,
     "omittedUnavailableMetadataCount": 0
   },
   "publications": [
@@ -76,7 +76,7 @@
     },
     {
       "id": "https://openalex.org/W4410719638",
-      "title": "Low-Cost Stereoscopic Optical-Coding Design for Depth Estimation Using End-to-End Optimization",
+      "title": "Low-Cost Stereoscopic Optical-Coding Design for Depth Estimation Using End-to-End Optimization",
       "publicationDate": "2025-01-01",
       "publicationYear": 2025,
       "doi": "10.1007/978-3-031-91838-4_25",
@@ -242,7 +242,7 @@
     },
     {
       "id": "https://openalex.org/W4226186187",
-      "title": "End-to-End Compressive Spectral Classification: A Deep Learning Approach Applied to the Grading of Tahiti Lime",
+      "title": "End-to-End Compressive Spectral Classification: A Deep Learning Approach Applied to the Grading of Tahiti Lime",
       "publicationDate": "2022-01-01",
       "publicationYear": 2022,
       "doi": "10.1007/978-3-030-99170-8_4",
@@ -338,30 +338,6 @@
       "bestOaLocation": null,
       "venue": "Communications in Computer and Information Science",
       "venueType": "book-chapter",
-      "topics": []
-    },
-    {
-      "id": "https://openalex.org/W2974202205",
-      "title": "ADMM-based ℓ 1 − ℓ 1 optimization algorithm for robust sparse channel estimation in OFDM systems",
-      "publicationDate": "2020-02-01",
-      "publicationYear": 2020,
-      "doi": "10.1016/j.sigpro.2019.107296",
-      "doiUrl": "https://doi.org/10.1016/j.sigpro.2019.107296",
-      "type": "journal-article",
-      "typeCrossref": "journal-article",
-      "authors": [
-        "Hector Vargas",
-        "Juan Ramirez",
-        "Henry Arguello"
-      ],
-      "authorsCount": 3,
-      "primaryLocation": {
-        "landingPageUrl": "http://dx.doi.org/10.1016/j.sigpro.2019.107296",
-        "pdfUrl": null
-      },
-      "bestOaLocation": null,
-      "venue": "Signal Processing",
-      "venueType": "journal-article",
       "topics": []
     },
     {
@@ -1365,8 +1341,8 @@
       "title": "A fast and accurate similarity-constrained subspace clustering algorithm for land cover segmentation",
       "publicationDate": null,
       "publicationYear": 2021,
-      "doi": "10.36227/techrxiv.14414789",
-      "doiUrl": "https://doi.org/10.36227/techrxiv.14414789",
+      "doi": "10.36227/techrxiv.14414789.v1",
+      "doiUrl": "https://doi.org/10.36227/techrxiv.14414789.v1",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -1824,8 +1800,8 @@
       "title": "ADMM-based ℓ1− ℓ1 optimization algorithm for robust sparse channel estimation in OFDM systems",
       "publicationDate": null,
       "publicationYear": 2020,
-      "doi": null,
-      "doiUrl": null,
+      "doi": "10.1016/j.sigpro.2019.107296",
+      "doiUrl": "https://doi.org/10.1016/j.sigpro.2019.107296",
       "type": "scholar-article",
       "typeCrossref": null,
       "authors": [
@@ -2681,6 +2657,31 @@
       },
       "bestOaLocation": null,
       "venue": "Gerencia Tecnológica Informática 7 (19), 59-68",
+      "venueType": null,
+      "topics": [],
+      "source": "google_scholar"
+    },
+    {
+      "id": "google-scholar:R7gjbGIAAAAJ:nqdriD65xNoC",
+      "title": "Arquitectura óptica de único pixel para el sensado compresivo de imágenes hiperespectrales",
+      "publicationDate": null,
+      "publicationYear": 2014,
+      "doi": null,
+      "doiUrl": null,
+      "type": "scholar-article",
+      "typeCrossref": null,
+      "authors": [
+        "HF Rueda-Chacón",
+        "CA Vargas-García",
+        "H Arguello-Fuentes"
+      ],
+      "authorsCount": 3,
+      "primaryLocation": {
+        "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=400&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:nqdriD65xNoC",
+        "pdfUrl": null
+      },
+      "bestOaLocation": null,
+      "venue": "Revista Facultad de Ingeniería Universidad de Antioquia, 124-133",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
@@ -12536,9 +12537,12 @@
       "authorsCount": 6,
       "primaryLocation": {
         "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:rTD5ala9j4wC",
-        "pdfUrl": null
+        "pdfUrl": "https://library.imaging.org/admin/apis/public/api/ist/website/downloadArticle/ei/32/14/art00013"
       },
-      "bestOaLocation": null,
+      "bestOaLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.2352/issn.2470-1173.2020.14.coimg-307",
+        "pdfUrl": "https://library.imaging.org/admin/apis/public/api/ist/website/downloadArticle/ei/32/14/art00013"
+      },
       "venue": "Electronic Imaging 32, 1-6",
       "venueType": null,
       "topics": [],
@@ -13558,9 +13562,12 @@
       "authorsCount": 4,
       "primaryLocation": {
         "landingPageUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R7gjbGIAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=R7gjbGIAAAAJ:QUX0mv85b1cC",
-        "pdfUrl": null
+        "pdfUrl": "https://library.imaging.org/admin/apis/public/api/ist/website/downloadArticle/ei/32/14/art00004"
       },
-      "bestOaLocation": null,
+      "bestOaLocation": {
+        "landingPageUrl": "http://dx.doi.org/10.2352/issn.2470-1173.2020.14.coimg-059",
+        "pdfUrl": "https://library.imaging.org/admin/apis/public/api/ist/website/downloadArticle/ei/32/14/art00004"
+      },
       "venue": "Electronic Imaging 32, 1-7",
       "venueType": null,
       "topics": [],
@@ -15313,9 +15320,9 @@
     },
     {
       "id": "google-scholar:R7gjbGIAAAAJ:g_UdREhPGEoC",
-      "title": "Systems and methods for privacy-preserving optics",
+      "title": "Systems and Methods for Privacy-Preserving Optics",
       "publicationDate": null,
-      "publicationYear": 2026,
+      "publicationYear": 2024,
       "doi": null,
       "doiUrl": null,
       "type": "scholar-article",
@@ -15331,16 +15338,16 @@
         "pdfUrl": null
       },
       "bestOaLocation": null,
-      "venue": "US Patent 12,651,379",
+      "venue": "US Patent App. 18/571,592",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
     },
     {
       "id": "google-scholar:R7gjbGIAAAAJ:U0iAMwwPxtsC",
-      "title": "Systems and methods for recognizing human actions from privacy-preserving optics",
+      "title": "Systems and Methods for Recognizing Human Actions from Privacy-Preserving Optics",
       "publicationDate": null,
-      "publicationYear": 2026,
+      "publicationYear": 2024,
       "doi": null,
       "doiUrl": null,
       "type": "scholar-article",
@@ -15359,7 +15366,7 @@
         "pdfUrl": null
       },
       "bestOaLocation": null,
-      "venue": "US Patent 12,738,096",
+      "venue": "US Patent App. 18/351,806",
       "venueType": null,
       "topics": [],
       "source": "google_scholar"
